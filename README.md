@@ -27,7 +27,7 @@ This GitHub is the public record of my research code and the skills I am buildin
 
 | Repository | What it is | Paper |
 |---|---|---|
-| [**agri-interactive-webmaps**](https://github.com/Dayovido/agri-interactive-webmaps) | Drone imagery → interactive farm web maps (Mapbox GL JS + Java): hover pop-ups, map swipe, style switching | *AIMS Agriculture and Food* 9(2) (2024) |
+| [**agri-interactive-webmaps**](https://github.com/Dayovido/agri-interactive-webmaps) | Drone imagery → interactive farm web maps (Mapbox GL JS, JavaScript): hover pop-ups, map swipe, style switching | *AIMS Agriculture and Food* 9(2) (2024) |
 | [**learning-lab**](https://github.com/Dayovido/learning-lab) | My practice projects: Linux shell, Git, Python for agricultural data, RothC from scratch, deep learning on satellite imagery | — |
 
 **In preparation:** code for RothC soil carbon scenarios and carbon-policy economics (*Agricultural Systems*, 2026), Sentinel-1/2 machine learning for soil organic carbon (*Smart Agricultural Technology*, 2025, co-author), and the E2D reproducibility package for rice alternate wetting and drying (with M. F. M. Guei).
@@ -47,7 +47,7 @@ Full list: [ORCID](https://orcid.org/0009-0006-4878-3413) · [Google Scholar](ht
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?logo=mapbox&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 **Currently building:** Linux & HPC workflows, PyTorch for remote sensing, reproducible research pipelines.
