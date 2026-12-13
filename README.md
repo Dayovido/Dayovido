@@ -27,11 +27,10 @@ This GitHub is the public record of my research code and the skills I am buildin
 
 | Repository | What it is | Paper |
 |---|---|---|
-| [**rothc-soc-carbon-policy**](https://github.com/Dayovido/rothc-soc-carbon-policy) | RothC soil carbon scenarios (CA / CT / organic) under CMIP6 SSP2-4.5 & SSP5-8.5, linked to carbon tax, subsidy and cap-and-trade NPV | *Agricultural Systems* 237 (2026) |
 | [**agri-interactive-webmaps**](https://github.com/Dayovido/agri-interactive-webmaps) | Drone imagery → interactive farm web maps (Mapbox GL JS + Java): hover pop-ups, map swipe, style switching | *AIMS Agriculture and Food* 9(2) (2024) |
-| [**sentinel-soc-ml**](https://github.com/Dayovido/sentinel-soc-ml) | Sentinel-1 SAR + Sentinel-2 MSI machine learning for soil organic carbon under conservation agriculture (Japan & Togo) | *Smart Agricultural Technology* 11 (2025), co-author |
-| [**e2d-rice-awd**](https://github.com/Dayovido/e2d-rice-awd) | Pointer to the E2D reproducibility package for rice alternate wetting and drying on Zenodo (led by M. F. M. Guei) | Manuscript in preparation |
 | [**learning-lab**](https://github.com/Dayovido/learning-lab) | My practice projects: Linux shell, Git, Python for agricultural data, RothC from scratch, deep learning on satellite imagery | — |
+
+**In preparation:** code for RothC soil carbon scenarios and carbon-policy economics (*Agricultural Systems*, 2026), Sentinel-1/2 machine learning for soil organic carbon (*Smart Agricultural Technology*, 2025, co-author), and the E2D reproducibility package for rice alternate wetting and drying (with M. F. M. Guei).
 
 ### Selected publications
 
